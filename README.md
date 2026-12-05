@@ -1,6 +1,8 @@
 # Android-Journal
 Journal App is a private, offline Android journal application. All entries are stored locally on your device using Android's SharedPreferences system. No data is sent to any server or cloud service.
 
+Download the latest release here: [https://github.com/g0730n/Android-Journal/releases/download/v1.4/journal-app-v1.4.apk]
+
 <img src="screenshots/Screenshot_20260926-170234.png" alt="App Demo Screenshot" width="300">
 
 ### Writing an Entry
